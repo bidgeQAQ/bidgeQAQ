@@ -1,5 +1,5 @@
 <div align="center">
-  🎮 Still a long way to go — and that's the fun part. 🎮
+  🎮 Making an Among-Us mod 🎮
 
 
 ---
